@@ -1,0 +1,6 @@
+{
+  "name": "Miles Tree LLC",
+  "description": "Veteran-owned, fully insured tree removal, pruning, stump grinding, and storm care in La Crosse County, WI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
